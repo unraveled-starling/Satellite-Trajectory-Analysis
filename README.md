@@ -56,12 +56,15 @@ Execute the notebook cells in sequence. The application opens an interactive des
 
 ## Project Scope
 
-This project demonstrates introductory applications of orbital mechanics and satellite trajectory visualisation using Python libraries. It combines interactive orbital parameter selection, Keplerian orbit plotting, and TLE-based satellite propagation.
+This project explores introductory applications of orbital mechanics through interactive orbital parameter selection, Keplerian orbit visualisation, and TLE-based satellite propagation. It was developed as an educational project while learning Python-based orbital analysis.
 
-The implementation is based on the accompanying notebook and is intended for educational and exploratory use.
+## Acknowledgements
+
+The initial implementation was developed by following an online tutorial and its accompanying GitHub source. The project was subsequently organised and documented in this repository.
 
 ## References
 
+- [Original tutorial and source repository](ORIGINAL_SOURCE_LINK)
 - [PyAstronomy Documentation](https://pyastronomy.readthedocs.io/)
 - [SGP4 Python Library](https://pypi.org/project/sgp4/)
 - [Matplotlib Documentation](https://matplotlib.org/stable/)
