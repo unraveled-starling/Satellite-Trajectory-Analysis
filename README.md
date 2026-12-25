@@ -64,7 +64,7 @@ The initial implementation was developed by following an online tutorial and its
 
 ## References
 
-- [Original tutorial and source repository](ORIGINAL_SOURCE_LINK)
+- [Original tutorial and source repository](https://github.com/ANG13T/python-for-aerospace/tree/main)
 - [PyAstronomy Documentation](https://pyastronomy.readthedocs.io/)
 - [SGP4 Python Library](https://pypi.org/project/sgp4/)
 - [Matplotlib Documentation](https://matplotlib.org/stable/)
